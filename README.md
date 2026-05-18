@@ -1,9 +1,3 @@
-## What I Learned
-- How LLMs work and how to make API calls
-- Why session_state is needed in Streamlit
-- How system instructions shape AI behavior
-- How temperature affects response variety
-- How to keep API keys secure using .env files
 
 # AI Chatbot 🤖
 A conversational AI chatbot built with Google Gemini and Streamlit.
@@ -75,6 +69,13 @@ streamlit run chatbot.py
 ```
 
 ---
+
+## What I Learned
+- How LLMs work and how to make API calls
+- Why session_state is needed in Streamlit
+- How system instructions shape AI behavior
+- How temperature affects response variety
+- How to keep API keys secure using .env files
 
 ## Note
 This runs locally only. Deployment coming soon!
